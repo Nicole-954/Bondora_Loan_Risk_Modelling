@@ -1,0 +1,14 @@
+metric,value
+analysis_rows,121461
+defaulted_rows,71253
+default_rate,0.5866327463136315
+all_four_unknown_rows,86395
+all_four_unknown_rate,0.7112982768131334
+all_four_unknown_first_date,2017-05-24 19:17:50
+all_four_unknown_last_date,2021-07-18 14:04:47
+known_group_default_rate,0.5682712599098843
+unknown_group_default_rate,0.5940853058626078
+rule_accuracy__Always predict default,0.5866327463136315
+rule_accuracy__Current debt days > 0,0.9108273437564322
+rule_accuracy__Interest/penalty balance > 0,0.871942434196985
+rule_accuracy__Principal overdue > 0,0.8243716089938334
